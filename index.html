@@ -175,6 +175,7 @@ body {
     margin-bottom: 25px;
 }
 
+/* Discord + Gmail icons */
 .discord-wrapper,
 .email-wrapper {
     display: inline-block;
@@ -183,6 +184,8 @@ body {
     border-radius: 20px;
     transition: 0.3s;
     text-align: center;
+    position: relative;
+    cursor: pointer;
 }
 
 .discord-wrapper:hover,
@@ -191,18 +194,29 @@ body {
     box-shadow: 0 0 30px black;
 }
 
+/* Icons */
 .discord-wrapper img,
 .email-wrapper img {
     width: 90px;
 }
 
+/* Labels are hidden by default */
+.discord-wrapper p,
 .email-wrapper p {
     color: white;
-    margin-top: 10px;
     font-weight: 600;
+    margin-top: 10px;
+    opacity: 0;
+    transition: 0.3s;
 }
 
-/* Make the Discord + Gmail section horizontal */
+/* Show label on hover */
+.discord-wrapper:hover p,
+.email-wrapper:hover p {
+    opacity: 1;
+}
+
+/* Flex container for footer links */
 .contact-links {
     display: flex;
     justify-content: center;
@@ -215,7 +229,7 @@ body {
 
 <!-- BRANDING -->
 <section class="branding">
-    <img src="logo.png">
+    <img src="images/logo.png" alt="Logo">
     <div>
         <h1>ASB's Premade's + Customs</h1>
         <p>Australia's Most Affordable ER:LC Liveries, Uniforms & More</p>
@@ -225,7 +239,7 @@ body {
 <!-- ABOUT -->
 <div class="about-wrapper">
     <div class="about-box">
-        <img src="about.webp">
+        <img src="images/about.webp" alt="About Us">
         <div class="about-content">
             <h2>About Us</h2>
             <p>
@@ -243,12 +257,12 @@ body {
 </div>
 
 <div class="gallery" id="gallery">
-    <img src="livery1.webp">
-    <img src="livery2.webp">
-    <img src="livery3.webp">
-    <img src="livery4.webp">
-    <img src="livery5.png">
-    <img src="livery6.png">
+    <img src="images/livery1.webp" alt="Livery 1">
+    <img src="images/livery2.webp" alt="Livery 2">
+    <img src="images/livery3.webp" alt="Livery 3">
+    <img src="images/livery4.webp" alt="Livery 4">
+    <img src="images/livery5.png" alt="Livery 5">
+    <img src="images/livery6.png" alt="Livery 6">
 </div>
 
 <!-- CONTACT -->
@@ -260,7 +274,7 @@ body {
         <!-- Discord -->
         <a href="https://discord.gg/BPXBsaAj" target="_blank">
             <div class="discord-wrapper">
-                <img src="discord.png">
+                <img src="images/discord.png" alt="Discord">
                 <p>Discord</p>
             </div>
         </a>
@@ -268,7 +282,7 @@ body {
         <!-- Gmail -->
         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=premadecontact@gmail.com" target="_blank">
             <div class="email-wrapper">
-                <img src="gmail.png">
+                <img src="images/gmail.png" alt="Gmail">
                 <p>Gmail</p>
             </div>
         </a>
