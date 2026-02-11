@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASB ER:LC Liveries</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #0f0f0f, #141c2b);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* ================= BRANDING ================= */
+
+.branding {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.branding img {
+    position: absolute;
+    width: 750px;
+    opacity: 0.06;
+    z-index: 1;
+}
+
+.branding h1 {
+    font-size: 4.5rem;
+    font-weight: 800;
+    z-index: 2;
+    transition: 0.3s;
+}
+
+.branding h1:hover {
+    text-shadow: 0 0 30px #00aaff;
+    transform: scale(1.05);
+}
+
+.branding p {
+    font-size: 2rem;
+    margin-top: 25px;
+    font-weight: 600;
+    color: #00aaff;
+}
+
+/* ================= ABOUT ================= */
+
+.about-wrapper {
+    padding: 100px 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.about-box {
+    position: relative;
+    max-width: 1200px;
+    width: 100%;
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 0 50px rgba(0,170,255,0.3);
+    transition: 0.4s;
+}
+
+.about-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 70px rgba(0,170,255,0.6);
+}
+
+.about-box img {
+    width: 100%;
+    height: 550px;
+    object-fit: cover;
+    filter: brightness(35%);
+}
+
+.about-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 20px;
+}
+
+.about-content h2 {
+    font-size: 3.2rem;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.about-content h2:hover {
+    color: #00aaff;
+    letter-spacing: 2px;
+}
+
+.about-content p {
+    font-size: 1.3rem;
+    max-width: 850px;
+}
+
+/* ================= EXAMPLES ================= */
+
+.examples-button {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.examples-button button {
+    padding: 22px 55px;
+    font-size: 1.3rem;
+    background: linear-gradient(45deg, #00aaff, #0077ff);
+    border: none;
+    color: white;
+    border-radius: 60px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.examples-button button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px #00aaff;
+}
+
+.gallery {
+    display: none;
+    padding: 50px;
+    text-align: center;
+}
+
+.gallery img {
+    width: 350px;
+    margin: 18px;
+    border-radius: 18px;
+    transition: 0.4s;
+    box-shadow: 0 0 25px rgba(0,170,255,0.2);
+}
+
+.gallery img:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 40px rgba(0,170,255,0.8);
+}
+
+/* ================= CONTACT ================= */
+
+.contact-box {
+    background: linear-gradient(45deg, #0077ff, #00aaff);
+    padding: 120px 20px;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.contact-box h2 {
+    font-size: 3rem;
+    margin-bottom: 30px;
+}
+
+.contact-box p {
+    font-size: 1.3rem;
+    margin-bottom: 25px;
+}
+
+.discord-wrapper,
+.email-wrapper {
+    display: inline-block;
+    background: black;
+    padding: 25px;
+    border-radius: 20px;
+    transition: 0.3s;
+    text-align: center;
+}
+
+.discord-wrapper:hover,
+.email-wrapper:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 30px black;
+}
+
+.discord-wrapper img,
+.email-wrapper img {
+    width: 90px;
+}
+
+.email-wrapper p {
+    color: white;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+/* Make the Discord + Gmail section horizontal */
+.contact-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+</style>
+</head>
+<body>
+
+<!-- BRANDING -->
+<section class="branding">
+    <img src="logo.png">
+    <div>
+        <h1>ASB's Premade's + Customs</h1>
+        <p>Australia's Most Affordable ER:LC Liveries, Uniforms & More</p>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<div class="about-wrapper">
+    <div class="about-box">
+        <img src="about.webp">
+        <div class="about-content">
+            <h2>About Us</h2>
+            <p>
+                ASB remains one of Australia's cheapest Livery Marketplaces.
+                We create realistic, affordable and professionally finished liveries.
+                Buy a premade, request a custom, or explore our growing marketplace.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- EXAMPLES -->
+<div class="examples-button">
+    <button onclick="toggleGallery()">CLICK HERE TO SEE EXAMPLES</button>
+</div>
+
+<div class="gallery" id="gallery">
+    <img src="livery1.webp">
+    <img src="livery2.webp">
+    <img src="livery3.webp">
+    <img src="livery4.webp">
+    <img src="livery5.png">
+    <img src="livery6.png">
+</div>
+
+<!-- CONTACT -->
+<section class="contact-box">
+    <h2>Get In Touch</h2>
+    <p>Join our Discord server or contact us via Gmail</p>
+
+    <div class="contact-links">
+        <!-- Discord -->
+        <a href="https://discord.gg/BPXBsaAj" target="_blank">
+            <div class="discord-wrapper">
+                <img src="discord.png">
+                <p>Discord</p>
+            </div>
+        </a>
+
+        <!-- Gmail -->
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=premadecontact@gmail.com" target="_blank">
+            <div class="email-wrapper">
+                <img src="gmail.png">
+                <p>Gmail</p>
+            </div>
+        </a>
+    </div>
+
+    <p>Leave feedback or open a management ticket to apply for staff.</p>
+</section>
+
+<script>
+function toggleGallery() {
+    const gallery = document.getElementById("gallery");
+    gallery.style.display = gallery.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>
